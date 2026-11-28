@@ -1,0 +1,3 @@
+- [x] Replace the portfolio portrait with the newly uploaded photo.
+- [x] Add a "My Professional Resume" section with a public link to the uploaded resume.
+- [x] Verify the portrait and resume link in the running portfolio; run project checks.

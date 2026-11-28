@@ -39,7 +39,7 @@ export function Contact({ compact = false }: { compact?: boolean }) {
       <div aria-hidden data-contact-glow className="absolute inset-0 bg-hero-glow" />
       <div className="container-cinema relative">
         <p data-contact-fade className="eyebrow mb-10 flex items-center gap-3">
-          <span className="rec-dot" /> {compact ? "Next scene" : "(06) — Contact"}
+          <span className="rec-dot" /> {compact ? "Next scene" : "(07) — Contact"}
         </p>
         <SplitReveal
             id="contact-title"

@@ -11,6 +11,7 @@
 
 ## Project rules
 - All portfolio content (projects, videos, bio, software, experience, contact links) lives in `src/data/portfolio.ts`; components only read from it, so content edits never touch layout code.
+- Keep each homepage section in a focused module under `src/components/home/` and compose sections in `src/routes/index.tsx` to preserve the established page structure.
 - Videos load on demand through `src/lib/video.ts` (Drive/YouTube/Vimeo/file); never put share URLs in `<video>` and never mount iframes before the visitor presses play.
 - Missing assets (photo, thumbnails) render labelled placeholders; never substitute generated or stock imagery for the editor's work or likeness.
 - GSAP work goes through `useGsap` in `src/lib/motion.ts` (scoped context + cleanup, reduced-motion aware); Lenis is owned by `SmoothScrollProvider` and synced to ScrollTrigger there.

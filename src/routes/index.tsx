@@ -6,6 +6,7 @@ import { Contact } from "@/components/home/Contact";
 import { Experience } from "@/components/home/Experience";
 import { Hero } from "@/components/home/Hero";
 import { Marquee } from "@/components/home/Marquee";
+import { Resume } from "@/components/home/Resume";
 import { Software } from "@/components/home/Software";
 import { Works } from "@/components/home/Works";
 
@@ -39,6 +40,7 @@ function Home() {
       <Beyond />
       <Software />
       <Experience />
+      <Resume />
       <Contact />
     </>
   );

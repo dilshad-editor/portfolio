@@ -4,7 +4,8 @@
  * Only verified information belongs here. Leave a field empty/null when the asset is not available yet;
  * the site then shows a clearly labelled placeholder instead of inventing content.
  */
-import photoAsset from "@/assets/dilshad-khan.jpg.asset.json";
+import photoAsset from "@/assets/dilshad-khan-portrait.png.asset.json";
+import resumeAsset from "@/assets/dilshad-khan-resume.pdf.asset.json";
 
 export type VideoSource =
   | { type: "drive"; id: string }
@@ -39,6 +40,7 @@ export const profile = {
   experienceHighlight: "6 Months of Paid Internship Experience",
   /** Professional photograph URL. null = show the labelled placeholder. */
   photo: photoAsset.url as string | null,
+  resumeUrl: resumeAsset.url,
   specializations: [
     "Short-form social media editing",
     "Instagram reels",
