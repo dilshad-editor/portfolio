@@ -2,7 +2,7 @@ import { QueryClient } from "@tanstack/react-query";
 import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
-import { getNextProject, projects } from "@/data/portfolio";
+import { experience, getNextProject, projects } from "@/data/portfolio";
 import { getEmbedUrl, getExternalUrl } from "@/lib/video";
 import { routeTree } from "@/routeTree.gen";
 
@@ -39,5 +39,11 @@ describe("portfolio projects", () => {
       expect(match?.routeId).toBe("/projects/$slug");
       expect(match?.routeId).not.toBe(rootRouteId);
     }
+  });
+});
+
+describe("portfolio experience", () => {
+  it("shows six months of video editing experience", () => {
+    expect(experience[0]?.period).toBe("6 Months");
   });
 });

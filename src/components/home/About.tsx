@@ -127,7 +127,7 @@ export function About() {
                 </span>
                 <div className="pb-2">
                   <p className="font-display text-lg font-bold uppercase leading-tight sm:text-xl">Months</p>
-                  <p className="text-sm text-muted-foreground">of paid internship experience</p>
+                  <p className="text-sm text-muted-foreground">of professional experience</p>
                 </div>
               </div>
               <div className="mt-6 h-px w-full bg-border">

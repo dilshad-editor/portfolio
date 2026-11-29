@@ -37,7 +37,7 @@ export const profile = {
   intro:
     "Transforming raw footage into compelling visual experiences through creative editing, cinematic color grading, immersive sound, and purposeful storytelling.",
   bio: "I'm Dilshad Khan, a professional video editor specializing in short-form social media videos, Instagram reels, engaging talking-head edits, and promotional content. My creative approach focuses on storytelling, smooth transitions, dynamic captions, and clean, engaging visuals that hold audience attention. I believe every edit should feel purposeful and bring the story to life.",
-  experienceHighlight: "6 Months of Paid Internship Experience",
+  experienceHighlight: "6 Months of Professional Experience",
   /** Professional photograph URL. null = show the labelled placeholder. */
   photo: photoAsset.url as string | null,
   resumeUrl: resumeAsset.url,
@@ -225,10 +225,10 @@ export const software = [
 export const experience = [
   {
     period: "6 Months",
-    title: "Paid Internship",
+    title: "Video Editing Experience",
     role: "Professional Video Editor",
     description:
-      "Gained professional video editing experience through a six-month paid internship, developing practical skills in editing, visual storytelling, color grading, music integration, sound effects, and engaging caption design.",
+      "Built six months of professional video editing experience, developing practical skills in editing, visual storytelling, color grading, music integration, sound effects, and engaging caption design.",
   },
 ];
 
